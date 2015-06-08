@@ -6,7 +6,7 @@ Code for Japan Summit 2014に関するまとめ
 ### Slackのチャンネル
 
 * Code for Japan Summit 2014のふりかえりを話すチャンネル
-- [#summit-future](https://cfj.slack.com/messages/summit-future)
+    - [#summit-future](https://cfj.slack.com/messages/summit-future)
 
 #### Slackのチャンネルでアーカイブ済み(保存)のもの 
 
