@@ -8,34 +8,59 @@
 イベントコンセプト：スタート  
 会場コンセプト：ワクワク  
 
-## 会場募集中
-[[2015開催地|2015開催地]]
 
-### オフラインMTG情報
+各種資料類
+------------
 
-* Code for Japan Summit 2015 準備会vol.3
+### スポンサー関連
+- [提案資料](https://goo.gl/umEH7B)
+- [進捗状況](https://goo.gl/12TV6k)
+- [種別一覧](https://goo.gl/IPt8hf)
+- [企画協賛広告案](https://goo.gl/P2caKL)
+
+### その他
+- [予算枠の試案](https://goo.gl/lKikpL)
+- [進行想定の俯瞰図](https://goo.gl/ZugUCG)
+- [イベントアイデア](https://goo.gl/cQghQc)
+
+### 過去の議事録
+- [事務局MTG（8/11）](https://goo.gl/jW2OAX)
+- [準備会Vol.4（8/10）](https://goo.gl/V2zGGx)
+- [準備会Vol.3（7/19）](https://goo.gl/fUozXM)
     - 日時：2015年7月19日19:00 - 22:00
     - 場所：Code for Japan 渋谷事務所  
        東京都渋谷区宇田川町3-14 渋谷セントラルビル 4F
-
-* Code for Japan Summit 2015 準備会vol.4 (コンテンツ決めワークショップ)
-    - 日時：2015年8月3日19:00 - 22:00
-    - 場所：Code for Japan 渋谷事務所  
-       東京都渋谷区宇田川町3-14 渋谷セントラルビル 4F
-
-終了
-
-* [Code for Japan Summit 2015 準備会vol.2](https://www.facebook.com/events/945067655535217/)
+- [準備会Vol.2（7/8）](https://goo.gl/fH1mOJ)
     - 日時：2015年7月8日19:00 - 22:30
     - 場所：Code for Japan 渋谷事務所  
        東京都渋谷区宇田川町3-14 渋谷セントラルビル 4F
     - [議事録](https://docs.google.com/document/d/1ULPz94juu9wuiKTb_r7S9OTYJncetBI9onW5-n_NOy0/edit#)
-
-* [Code for Japan Summit 2015 準備会キックオフ](https://www.facebook.com/events/992391680785452/)
+- [準備会Vol.1（6/6）](https://goo.gl/KU6X1s)
     - 日時：2015年6月6日17:00 - 20:00
     - 場所：Code for Japan 渋谷事務所  
        東京都渋谷区宇田川町3-14 渋谷セントラルビル 4F
     - [議事録](https://docs.google.com/document/d/1wc541OBFlGpI6O0qcCmxwv9BRn5VizqwJDwujCw2-cQ/edit)
     - [MTGの録画](https://www.youtube.com/watch?v=XonG9-9E3Ss&feature=youtu.be)
+
+### 連絡用のSlack（チャットツール）
+- [総合チャンネル](https://cfj.slack.com/messages/summit-2015/)
+- [コンテンツチーム](https://cfj.slack.com/messages/summit-2015-con/)
+- [スポンサーチーム](https://cfj.slack.com/messages/summit-2015-sp/)
+- [事務局チーム](https://cfj.slack.com/messages/summit-2015-jimu/)
+
+### 会場募集中
+~~[[2015開催地|2015開催地]]~~
+
+### オフラインMTG情報
+
+* Code for Japan Summit 2015 準備会vol.3
+
+* Code for Japan Summit 2015 準備会vol.4 (コンテンツ決めワークショップ)
+
+終了
+
+* [Code for Japan Summit 2015 準備会vol.2](https://www.facebook.com/events/945067655535217/)
+
+* [Code for Japan Summit 2015 準備会キックオフ](https://www.facebook.com/events/992391680785452/)
 
 
