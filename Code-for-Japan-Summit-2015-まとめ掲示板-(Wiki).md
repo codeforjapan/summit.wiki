@@ -10,9 +10,9 @@ Code for Japan Summit 2015は下記で開催をします
 
 関連ページ
 ----------
-* [Code for Japan Summit 2015ホームページ](http://summit2015.code4japan.org/)
-* [サミット連絡用Facebookグループ][1]
-* [サミットゲストスピーカー提案フォーム](https://docs.google.com/forms/d/1ZkuUPlN9UXk8WYTOozLA3cxZ8_uaf3uME3buoeisEgQ/viewform)
+* [Code for Japan Summit 2015 ホームページ](http://summit2015.code4japan.org/)
+* [Code for Japan Summit 2015 Facebookイベント][1]
+* [Code for Japan Summit 2015 ゲストスピーカー提案フォーム](https://docs.google.com/forms/d/1ZkuUPlN9UXk8WYTOozLA3cxZ8_uaf3uME3buoeisEgQ/viewform)
 
 [1]: https://www.facebook.com/events/131517790520820/
 
@@ -33,6 +33,7 @@ Code for Japan Summit 2015は下記で開催をします
 ### 過去の議事録
 - [準備会Vol.5（9/8）]()
    - [facebookイベント](https://www.facebook.com/events/765977976861506/)
+- [コードフォージャパンサミット豊島ランチ](https://www.facebook.com/events/441238362726069/)
 - [事務局MTG（8/11）](https://goo.gl/jW2OAX)
 - [準備会Vol.4（8/10）](https://goo.gl/V2zGGx)
 - [準備会Vol.3（7/19）](https://goo.gl/fUozXM)
@@ -55,8 +56,7 @@ Code for Japan Summit 2015は下記で開催をします
 
 ### Code for Japan [Slackチャンネル](https://cfj.slack.com/)
 Code for Japan Summit 2015に関する話は、[**Slack**](https://slack.com/)というツールのチャンネルで行います。
-参加される方は、Code for JapanのSlackに招待いたしますので、[サミット連絡用Facebookグループ][1]に連絡ください。
-登録にはメールアドレスが必要です
+参加される方は、Code for JapanのSlackに招待いたしますので、[Code for Japan Summit 2015 Facebookイベント][1]に連絡ください。登録にはメールアドレスが必要です
 
 #### チャンネル
 - [総合チャンネル (#summit-2015)](https://cfj.slack.com/messages/summit-2015/)
