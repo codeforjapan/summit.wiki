@@ -31,11 +31,13 @@
     - 場所：Code for Japan 渋谷事務所  
        東京都渋谷区宇田川町3-14 渋谷セントラルビル 4F
 - [準備会Vol.2（7/8）](https://goo.gl/fH1mOJ)
+    - [facebookイベント](https://www.facebook.com/events/945067655535217/)
     - 日時：2015年7月8日19:00 - 22:30
     - 場所：Code for Japan 渋谷事務所  
        東京都渋谷区宇田川町3-14 渋谷セントラルビル 4F
     - [議事録](https://docs.google.com/document/d/1ULPz94juu9wuiKTb_r7S9OTYJncetBI9onW5-n_NOy0/edit#)
 - [準備会Vol.1（6/6）](https://goo.gl/KU6X1s)
+    - [facebookイベント](https://www.facebook.com/events/992391680785452/)
     - 日時：2015年6月6日17:00 - 20:00
     - 場所：Code for Japan 渋谷事務所  
        東京都渋谷区宇田川町3-14 渋谷セントラルビル 4F
@@ -48,19 +50,5 @@
 - [スポンサーチーム](https://cfj.slack.com/messages/summit-2015-sp/)
 - [事務局チーム](https://cfj.slack.com/messages/summit-2015-jimu/)
 
-### 会場募集中
+### ~~会場募集中~~
 ~~[[2015開催地|2015開催地]]~~
-
-### オフラインMTG情報
-
-* Code for Japan Summit 2015 準備会vol.3
-
-* Code for Japan Summit 2015 準備会vol.4 (コンテンツ決めワークショップ)
-
-終了
-
-* [Code for Japan Summit 2015 準備会vol.2](https://www.facebook.com/events/945067655535217/)
-
-* [Code for Japan Summit 2015 準備会キックオフ](https://www.facebook.com/events/992391680785452/)
-
-
