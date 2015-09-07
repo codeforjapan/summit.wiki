@@ -54,7 +54,8 @@ Code for Japan Summit 2015は下記で開催をします
     - [議事録](https://docs.google.com/document/d/1wc541OBFlGpI6O0qcCmxwv9BRn5VizqwJDwujCw2-cQ/edit)
     - [MTGの録画](https://www.youtube.com/watch?v=XonG9-9E3Ss&feature=youtu.be)
 
-### Code for Japan [Slackチャンネル](https://cfj.slack.com/)
+### サミットに関する議論の場所
+
 Code for Japan Summit 2015に関する話は、[**Slack**](https://slack.com/)というツールのチャンネルで行います。
 参加される方は、Code for JapanのSlackに招待いたしますので、[Code for Japan Summit 2015 Facebookイベント][1]に連絡ください。登録にはメールアドレスが必要です
 
