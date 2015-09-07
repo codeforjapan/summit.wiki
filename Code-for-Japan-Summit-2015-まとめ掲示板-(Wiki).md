@@ -1,13 +1,18 @@
-# 開催概要
+開催概要
+-------
+Code for Japan Summit 2015は下記で開催をします
 
-日程：  
-* 11月06日（金）：プレイベント1（平日出れる人向け）、前夜祭
-* 11月07日（土）：プレイベント2（休日出れる人向け）
-* 11月08日（日）：コアデイ
+* 場所：豊島区役所（旧庁舎）
+* 日程： 2015/11/06 〜 2015/11/08
+  - 2015/11/06（金）：プレイベント1（平日出れる人向け）、前夜祭
+  - 2015/11/07（土）：プレイベント2（休日出れる人向け）
+  - 2015/11/08（日）：コアデイ
 
-イベントコンセプト：スタート  
-会場コンセプト：ワクワク  
-
+関連ページ
+----------
+* [Code for Japan Summit 2015ホームページ](http://summit2015.code4japan.org/)
+* [連絡用Facebookグループ](https://www.facebook.com/events/131517790520820/)
+* [サミットゲストスピーカー提案フォーム](https://docs.google.com/forms/d/1ZkuUPlN9UXk8WYTOozLA3cxZ8_uaf3uME3buoeisEgQ/viewform)
 
 各種資料類
 ------------
@@ -46,8 +51,10 @@
     - [議事録](https://docs.google.com/document/d/1wc541OBFlGpI6O0qcCmxwv9BRn5VizqwJDwujCw2-cQ/edit)
     - [MTGの録画](https://www.youtube.com/watch?v=XonG9-9E3Ss&feature=youtu.be)
 
-### 連絡用のSlackチャンネル（https://cfj.slack.com/）
-Slackの参加には招待が必要です
+### Code for Japan [Slackチャンネル](https://cfj.slack.com/)
+Code for Japan Summit 2015に関する話は、[**Slack**](https://slack.com/)というツールのチャンネルで行います。
+参加される方は、Code for JapanのSlackに招待いたしますので、メールアドレスをお知らせください。  
+メールアドレスは、Code for Japanのfacebookグループの[Code for Japan 参加メンバー向けグループ][1]のタイムラインで連絡をして頂くか、連絡先メールアドレス：<a href="mailto:admin@code4japan.org">admin@code4japan.org</a>にメールで連絡ください。
 
 - [総合チャンネル (#summit-2015)](https://cfj.slack.com/messages/summit-2015/)
 - [企画・コンテンツチームのチャネル (#summit-2015-con)](https://cfj.slack.com/messages/summit-2015-con/)
@@ -56,7 +63,6 @@ Slackの参加には招待が必要です
 - [パンフレット、ホームページ、プレスなど外部広報に関するチャンネル(#summit-2015-media)](https://cfj.slack.com/messages/summit-2015-media/)
 - [豊島区とのやり取りについてまとめるチャンネル(#summit-2015-toshima)](https://cfj.slack.com/messages/summit-2015-toshima/)
 - [サミットで来年はこれをやりたい！とか、反省点をまとめるチャンネル(#summit-future)](https://cfj.slack.com/messages/summit-future/)
-
 
 ### その他
 - Code for Japan Summit 2015 準備会のGoogleカレンダー (不明)
