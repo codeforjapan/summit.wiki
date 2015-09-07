@@ -24,6 +24,8 @@
 - [イベントアイデア](https://goo.gl/cQghQc)
 
 ### 過去の議事録
+- [準備会Vol.5（9/8）]()
+   - [facebookイベント](https://www.facebook.com/events/765977976861506/)
 - [事務局MTG（8/11）](https://goo.gl/jW2OAX)
 - [準備会Vol.4（8/10）](https://goo.gl/V2zGGx)
 - [準備会Vol.3（7/19）](https://goo.gl/fUozXM)
@@ -44,11 +46,20 @@
     - [議事録](https://docs.google.com/document/d/1wc541OBFlGpI6O0qcCmxwv9BRn5VizqwJDwujCw2-cQ/edit)
     - [MTGの録画](https://www.youtube.com/watch?v=XonG9-9E3Ss&feature=youtu.be)
 
-### 連絡用のSlack（チャットツール）
-- [総合チャンネル](https://cfj.slack.com/messages/summit-2015/)
-- [コンテンツチーム](https://cfj.slack.com/messages/summit-2015-con/)
-- [スポンサーチーム](https://cfj.slack.com/messages/summit-2015-sp/)
-- [事務局チーム](https://cfj.slack.com/messages/summit-2015-jimu/)
+### 連絡用のSlackチャンネル（https://cfj.slack.com/）
+Slackの参加には招待が必要です
+
+- [総合チャンネル (#summit-2015)](https://cfj.slack.com/messages/summit-2015/)
+- [企画・コンテンツチームのチャネル (#summit-2015-con)](https://cfj.slack.com/messages/summit-2015-con/)
+- [PR（及びスポンサー）チームのチャネル (#summit-2015-sp)](https://cfj.slack.com/messages/summit-2015-sp/)
+- [サミット事務局チームのチャネル (#summit-2015-jimu)](https://cfj.slack.com/messages/summit-2015-jimu/)
+- [パンフレット、ホームページ、プレスなど外部広報に関するチャンネル(#summit-2015-media)](https://cfj.slack.com/messages/summit-2015-media/)
+- [豊島区とのやり取りについてまとめるチャンネル(#summit-2015-toshima)](https://cfj.slack.com/messages/summit-2015-toshima/)
+- [サミットで来年はこれをやりたい！とか、反省点をまとめるチャンネル(#summit-future)](https://cfj.slack.com/messages/summit-future/)
+
+
+### その他
+- Code for Japan Summit 2015 準備会のGoogleカレンダー (不明)
 
 ### ~~会場募集中~~
 ~~[[2015開催地|2015開催地]]~~
