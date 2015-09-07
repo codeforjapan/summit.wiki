@@ -33,7 +33,7 @@ Code for Japan Summit 2015は下記で開催をします
 ### 過去の議事録
 - [準備会Vol.5（9/8）]()
    - [facebookイベント](https://www.facebook.com/events/765977976861506/)
-- [コードフォージャパンサミット豊島ランチ](https://www.facebook.com/events/441238362726069/)
+- [コードフォージャパンサミット豊島ランチ (8/21)](https://www.facebook.com/events/441238362726069/)
 - [事務局MTG（8/11）](https://goo.gl/jW2OAX)
 - [準備会Vol.4（8/10）](https://goo.gl/V2zGGx)
 - [準備会Vol.3（7/19）](https://goo.gl/fUozXM)
