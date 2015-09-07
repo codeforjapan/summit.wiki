@@ -21,7 +21,6 @@ Code for Japan Summit 2015は下記で開催をします
 
 ### スポンサー関連
 - [提案資料](https://goo.gl/umEH7B)
-- [進捗状況](https://goo.gl/12TV6k)
 - [種別一覧](https://goo.gl/IPt8hf)
 - [企画協賛広告案](https://goo.gl/P2caKL)
 
@@ -71,5 +70,5 @@ Code for Japan Summit 2015に関する話は、[**Slack**](https://slack.com/)�
 ### その他
 - Code for Japan Summit 2015 準備会のGoogleカレンダー (不明)
 
-### ~~会場募集中~~
-~~[[2015開催地|2015開催地]]~~
+### 会場確定
+- [2015開催地](http://www.city.toshima.lg.jp/024/kuse/project/030614.html)
