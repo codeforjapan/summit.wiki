@@ -36,8 +36,11 @@ Code for Japan Summit 2015は下記で開催をします
 - [予算枠の試案](https://goo.gl/lKikpL)
 - [進行想定の俯瞰図](https://goo.gl/ZugUCG)
 - [イベントアイデア](https://goo.gl/cQghQc)
+- [タイムスケジュール(案)](https://docs.google.com/spreadsheets/d/1ai19CBL5SuRDV2QaecUroISdtOMzBgeH3foYG68qy_w/edit)
 
 ### 過去の議事録
+- [準備会Vol.6（9/25）]()
+   - [facebookイベント](https://www.facebook.com/events/890019177747099/)
 - [準備会Vol.5（9/8）]()
    - [facebookイベント](https://www.facebook.com/events/765977976861506/)
 - [コードフォージャパンサミット豊島ランチ (8/21)](https://www.facebook.com/events/441238362726069/)
