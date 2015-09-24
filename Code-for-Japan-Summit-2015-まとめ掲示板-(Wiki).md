@@ -39,7 +39,7 @@ Code for Japan Summit 2015は下記で開催をします
 - [タイムスケジュール(案)](https://docs.google.com/spreadsheets/d/1ai19CBL5SuRDV2QaecUroISdtOMzBgeH3foYG68qy_w/edit)
 
 ### 過去の議事録
-- [準備会Vol.6（9/25）]()
+- 準備会Vol.6（9/25）
    - [facebookイベント](https://www.facebook.com/events/890019177747099/)
 - 準備会Vol.5（9/8）(議事録は未だ公開されてません)
    - [facebookイベント](https://www.facebook.com/events/765977976861506/)
