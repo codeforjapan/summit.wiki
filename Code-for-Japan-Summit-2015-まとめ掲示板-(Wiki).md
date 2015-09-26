@@ -34,12 +34,16 @@ Code for Japan Summit 2015は下記で開催をします
 
 - [スポンサー向け資料のフォルダ](https://drive.google.com/drive/u/0/folders/0B3JGwhMm-riba2ZNbFdOOEExUDQ)
 
+### 記者会見
+Code for Japan Summit 2015の記者会見を 2015-09-25(金)13:00から開催しました。
+- [イベントページ](https://codeforjapan.doorkeeper.jp/events/31720)
+- [記者会見の資料](https://drive.google.com/drive/u/0/folders/0BzcAdV3yyP3Md3pmNHdFN2hhc2s)
+
 ### その他
 - [予算枠の試案](https://goo.gl/lKikpL)
 - [進行想定の俯瞰図](https://goo.gl/ZugUCG)
 - [イベントアイデア](https://goo.gl/cQghQc)
 - [タイムスケジュール(案)](https://docs.google.com/spreadsheets/d/1ai19CBL5SuRDV2QaecUroISdtOMzBgeH3foYG68qy_w/edit)
-- [【記者会見】Code for Japan 豊島区と連携し国際カンファレンス『コードフォージャパンサミット2015』を開催](https://codeforjapan.doorkeeper.jp/events/31720)
 
 ### 過去の議事録
 - 準備会Vol.6（9/25）
