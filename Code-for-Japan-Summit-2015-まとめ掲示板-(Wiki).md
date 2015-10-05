@@ -13,6 +13,7 @@ Code for Japan Summit 2015は下記で開催をします
 関連ページ
 ----------
 * [Code for Japan Summit 2015 申し込みページ (Peatix)](http://cfjsummit2015.peatix.com/)
+* [Code for Japan Summit 2015 個人スポンサーの募集](http://cfjsummit2015supporter.peatix.com/)
 * [Code for Japan Summit 2015 ホームページ](http://summit2015.code4japan.org/)
 * [Code for Japan Summit 2015 Facebookイベント][1]
 
