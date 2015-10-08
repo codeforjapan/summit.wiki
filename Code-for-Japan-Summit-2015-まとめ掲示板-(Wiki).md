@@ -45,9 +45,24 @@ Code for Japan Summit 2015の記者会見を 2015-09-25(金)13:00から開催し
 - [予算枠の試案](https://goo.gl/lKikpL)
 - [進行想定の俯瞰図](https://goo.gl/ZugUCG)
 - [イベントアイデア](https://goo.gl/cQghQc)
-- [タイムスケジュール(案)](https://docs.google.com/spreadsheets/d/1ai19CBL5SuRDV2QaecUroISdtOMzBgeH3foYG68qy_w/edit)
+- ~~[サミットタイムテーブル0914 (obsolate)](https://docs.google.com/spreadsheets/d/1ai19CBL5SuRDV2QaecUroISdtOMzBgeH3foYG68qy_w/edit)~~
+- [サミットタイムテーブル1007](https://docs.google.com/spreadsheets/d/1U_kdPncpcrlc1i9itL1SZfN_fCdID7jpojfDrDOn3So/edit)
 
-### 過去の議事録
+### これからのイベントと予定
+- 準備会Vol.7（10/10）
+   - [facebookイベント](https://www.facebook.com/events/1653382354905794/)
+- 準備会Vol.8 (10/17) 兼 Code for Tokyoハックデイ
+- 準備会Vol.9 (10/24)
+- 準備会Vol.10 (10/31)
+- 準備会Vol.11 (11/1)
+- 準備会Vol.12 (11/5)（設営）
+
+#### 
+- 10/17：プレイベント
+- 10/18：RESASハンズオン
+- 10/31-11/1：IBMハッカソン
+
+### 過去のイベントと議事録
 - 準備会Vol.6（9/25）
    - [facebookイベント](https://www.facebook.com/events/890019177747099/)
 - 準備会Vol.5（9/8）(議事録は未だ公開されてません)
