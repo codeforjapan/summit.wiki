@@ -45,7 +45,7 @@ Code for Japan Summit 2015の記者会見を 2015-09-25(金)13:00から開催し
 - [予算枠の試案](https://goo.gl/lKikpL)
 - [進行想定の俯瞰図](https://goo.gl/ZugUCG)
 - [イベントアイデア](https://goo.gl/cQghQc)
-- ~~[サミットタイムテーブル0914 (obsolate)](https://docs.google.com/spreadsheets/d/1ai19CBL5SuRDV2QaecUroISdtOMzBgeH3foYG68qy_w/edit)~~
+- ~~[サミットタイムテーブル0914](https://docs.google.com/spreadsheets/d/1ai19CBL5SuRDV2QaecUroISdtOMzBgeH3foYG68qy_w/edit)~~
 - [サミットタイムテーブル1007](https://docs.google.com/spreadsheets/d/1U_kdPncpcrlc1i9itL1SZfN_fCdID7jpojfDrDOn3So/edit)
 
 ### これからのイベントと予定
