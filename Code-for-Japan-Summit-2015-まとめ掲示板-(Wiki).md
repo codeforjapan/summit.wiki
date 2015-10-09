@@ -26,7 +26,7 @@
 
 #### 登録フォーム
 
-**<span style="color:red">各登録フォームからの一般募集は一旦締め切りました。ありがとうございました。</span>**
+**<span style="color:red">各登録フォームからの一般募集は一旦締め切りました。</span>**
 
 * ~~[ゲストスピーカー提案フォーム](https://docs.google.com/forms/d/1ZkuUPlN9UXk8WYTOozLA3cxZ8_uaf3uME3buoeisEgQ/viewform)~~
 * ~~[会場内ブース出展希望](https://docs.google.com/forms/d/1yfxEbQ1UidVbpnu09rjt23QplFC14D0f1yVbnTLEvkk/viewform)~~
