@@ -62,7 +62,7 @@ Code for Japan Summit 2015の記者会見を 2015-09-25(金)13:00から開催し
 
 ### その他
 - [予算枠の試案](https://goo.gl/lKikpL)
-- [進行想定の俯瞰図](https://goo.gl/ZugUCG)
+- ~~[進行想定の俯瞰図](https://goo.gl/ZugUCG)~~
 - [イベントアイデア](https://goo.gl/cQghQc)
 
 ### これからのイベントと予定
