@@ -18,7 +18,8 @@ Code for Japan Summit 2015は下記で開催をします
 * [Code for Japan Summit 2015 Facebookイベント][1]
 
 #### 登録フォーム
-<>
+
+<span style="color:red">各登録フォームからの一般募集は一旦締め切りました。ありがとうございました。</span>
 
 * [ゲストスピーカー提案フォーム](https://docs.google.com/forms/d/1ZkuUPlN9UXk8WYTOozLA3cxZ8_uaf3uME3buoeisEgQ/viewform)
 * [会場内ブース出展希望](https://docs.google.com/forms/d/1yfxEbQ1UidVbpnu09rjt23QplFC14D0f1yVbnTLEvkk/viewform)
@@ -47,6 +48,7 @@ Code for Japan Summit 2015は下記で開催をします
 * [サミット登壇者情報シート](https://drive.google.com/file/d/0B8MBrPe8ha1EU1NNbk4xb0F6c3M/view)
 
 ### スポンサー関連
+
 - [提案資料](https://goo.gl/umEH7B)
 - [種別一覧](https://goo.gl/IPt8hf)
 - [企画協賛広告案](https://goo.gl/P2caKL)
