@@ -37,14 +37,12 @@ Code for Japan Summit 2015は下記で開催をします
 - [サミットタイムテーブル1007](https://docs.google.com/spreadsheets/d/1U_kdPncpcrlc1i9itL1SZfN_fCdID7jpojfDrDOn3So/edit)
 
 ### サミット案内状
-
 * [サミット企画者登壇者への案内書 (登壇者・企画者向け)](https://docs.google.com/document/d/13YXUFqcGrTzaoudrZCaMpBxrWAZXJIXZGSdH3jrfljE)
 * [サミットブースポスター企画者様への案内書 (ブース・ポスター企画者向け)](https://docs.google.com/document/d/1Fx3LCQEMB-JoKn3KHXvtNeGjF-i2F8IX08M0RduyNVQ)
 
 ### サミット提出書類
-
 * [サミット企画情報シート](https://drive.google.com/file/d/0B8MBrPe8ha1EVk9nMEJFejZ2NGs/view)
-* [サミットブース設置情報シート](https://drive.google.com/file/d/0B8MBrPe8ha1EWTRoYkFXYURKcWM/view]
+* [サミットブース設置情報シート](https://drive.google.com/file/d/0B8MBrPe8ha1EWTRoYkFXYURKcWM/view)
 * [サミット登壇者情報シート](https://drive.google.com/file/d/0B8MBrPe8ha1EU1NNbk4xb0F6c3M/view)
 
 ### スポンサー関連
