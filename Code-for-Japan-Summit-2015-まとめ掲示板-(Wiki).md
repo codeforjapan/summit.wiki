@@ -63,7 +63,7 @@ Code for Japan Summit 2015の記者会見を 2015-09-25(金)13:00から開催し
 - 10/31-11/1：IBMハッカソン
 
 ### 過去のイベントと議事録
-- 準備会Vol.6（9/25）
+- 準備会Vol.6（9/25）(議事録は未だ公開されてません)
    - [facebookイベント](https://www.facebook.com/events/890019177747099/)
 - 準備会Vol.5（9/8）(議事録は未だ公開されてません)
    - [facebookイベント](https://www.facebook.com/events/765977976861506/)
