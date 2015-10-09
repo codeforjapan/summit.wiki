@@ -26,11 +26,12 @@
 
 #### 登録フォーム
 
-**<span style="color:red">各登録フォームからの一般募集は一旦締め切りました。</span>**
+* [会場内ブース出展希望](https://docs.google.com/forms/d/1yfxEbQ1UidVbpnu09rjt23QplFC14D0f1yVbnTLEvkk/viewform)
+* [ポスターセッション](https://docs.google.com/forms/d/1BiKi4FUjzMuvga26saPhHR7IbhGtyr8HwqZaBd6jfok/viewform)
+
+**<span style="color:red">下記の登録フォームからの一般募集は締め切りました。</span>**
 
 * ~~[ゲストスピーカー提案フォーム](https://docs.google.com/forms/d/1ZkuUPlN9UXk8WYTOozLA3cxZ8_uaf3uME3buoeisEgQ/viewform)~~
-* ~~[会場内ブース出展希望](https://docs.google.com/forms/d/1yfxEbQ1UidVbpnu09rjt23QplFC14D0f1yVbnTLEvkk/viewform)~~
-* ~~[ポスターセッション](https://docs.google.com/forms/d/1BiKi4FUjzMuvga26saPhHR7IbhGtyr8HwqZaBd6jfok/viewform)~~
 * ~~[ワークショップ開催（一般参加型）](https://docs.google.com/forms/d/1zRFVS_B2khVViqvAGIjKJA1s_NhscxZKpE5cqnJI7jo/viewform)~~
 * ~~[ワークショップ開催（講師養成型）](https://docs.google.com/forms/d/1y3xQPjRCbeZ8Oion1s6YcEyET8IcH95Qd1_4_iktwuE/viewform)~~
 
@@ -48,6 +49,7 @@
 * [サミットブースポスター企画者様への案内書 (ブース・ポスター企画者向け)](https://docs.google.com/document/d/1Fx3LCQEMB-JoKn3KHXvtNeGjF-i2F8IX08M0RduyNVQ)
 
 ### サミット提出書類
+
 * [サミット企画情報シート](https://drive.google.com/file/d/0B8MBrPe8ha1EVk9nMEJFejZ2NGs/view)
 * [サミットブース設置情報シート](https://drive.google.com/file/d/0B8MBrPe8ha1EWTRoYkFXYURKcWM/view)
 * [サミット登壇者情報シート](https://drive.google.com/file/d/0B8MBrPe8ha1EU1NNbk4xb0F6c3M/view)
@@ -61,11 +63,13 @@
 - [スポンサー向け資料のフォルダ](https://drive.google.com/drive/u/0/folders/0B3JGwhMm-riba2ZNbFdOOEExUDQ)
 
 ### 記者会見
+
 Code for Japan Summit 2015の記者会見を 2015-09-25(金)13:00から開催しました。
 - [記者会見のイベントページ](https://codeforjapan.doorkeeper.jp/events/31720)
 - [記者会見の資料](https://drive.google.com/drive/u/0/folders/0BzcAdV3yyP3Md3pmNHdFN2hhc2s)
 
 ### その他
+
 - [予算枠の試案](https://goo.gl/lKikpL)
 - ~~[進行想定の俯瞰図](https://goo.gl/ZugUCG)~~
 - [イベントアイデア](https://goo.gl/cQghQc)
