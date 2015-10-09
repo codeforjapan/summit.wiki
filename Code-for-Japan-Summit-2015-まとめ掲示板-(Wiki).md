@@ -21,11 +21,11 @@ Code for Japan Summit 2015は下記で開催をします
 
 **<span style="color:red">各登録フォームからの一般募集は一旦締め切りました。ありがとうございました。</span>**
 
-* [ゲストスピーカー提案フォーム](https://docs.google.com/forms/d/1ZkuUPlN9UXk8WYTOozLA3cxZ8_uaf3uME3buoeisEgQ/viewform)
-* [会場内ブース出展希望](https://docs.google.com/forms/d/1yfxEbQ1UidVbpnu09rjt23QplFC14D0f1yVbnTLEvkk/viewform)
-* [ポスターセッション](https://docs.google.com/forms/d/1BiKi4FUjzMuvga26saPhHR7IbhGtyr8HwqZaBd6jfok/viewform)
-* [ワークショップ開催（一般参加型）](https://docs.google.com/forms/d/1zRFVS_B2khVViqvAGIjKJA1s_NhscxZKpE5cqnJI7jo/viewform)
-* [ワークショップ開催（講師養成型）](https://docs.google.com/forms/d/1y3xQPjRCbeZ8Oion1s6YcEyET8IcH95Qd1_4_iktwuE/viewform)
+* ~~[ゲストスピーカー提案フォーム](https://docs.google.com/forms/d/1ZkuUPlN9UXk8WYTOozLA3cxZ8_uaf3uME3buoeisEgQ/viewform)~~
+* ~~[会場内ブース出展希望](https://docs.google.com/forms/d/1yfxEbQ1UidVbpnu09rjt23QplFC14D0f1yVbnTLEvkk/viewform)~~
+* ~~[ポスターセッション](https://docs.google.com/forms/d/1BiKi4FUjzMuvga26saPhHR7IbhGtyr8HwqZaBd6jfok/viewform)~~
+* ~~[ワークショップ開催（一般参加型）](https://docs.google.com/forms/d/1zRFVS_B2khVViqvAGIjKJA1s_NhscxZKpE5cqnJI7jo/viewform)~~
+* ~~[ワークショップ開催（講師養成型）](https://docs.google.com/forms/d/1y3xQPjRCbeZ8Oion1s6YcEyET8IcH95Qd1_4_iktwuE/viewform)~~
 
 [1]: https://www.facebook.com/events/131517790520820/
 
