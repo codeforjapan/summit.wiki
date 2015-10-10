@@ -37,6 +37,11 @@
 
 [1]: https://www.facebook.com/events/131517790520820/
 
+タスク関係
+------------
+
+* [コンテンツ関連のタスク管理 (一部)](https://trello.com/b/5tD3rX6D/cfjsummit2015)
+
 各種資料類
 ------------
 
