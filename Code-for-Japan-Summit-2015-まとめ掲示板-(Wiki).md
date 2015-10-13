@@ -73,6 +73,8 @@
 Code for Japan Summit 2015の記者会見を 2015-09-25(金)13:00から開催しました。
 - [記者会見のイベントページ](https://codeforjapan.doorkeeper.jp/events/31720)
 - [記者会見の資料](https://drive.google.com/drive/u/0/folders/0BzcAdV3yyP3Md3pmNHdFN2hhc2s)
+- [Code for Japan Summit 2015記者会見 (YouTube)](https://www.youtube.com/watch?v=hyDviqWE0jQ)
+- [code for japan 2015](http://www.ustream.tv/recorded/74084416)
 
 ### その他
 
