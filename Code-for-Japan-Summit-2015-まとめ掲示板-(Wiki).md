@@ -25,6 +25,9 @@
 * [Code for Japan Summit 2015 Facebookイベント][1]
 * [Code for japan Summit 2015 プレイベント (関係者・招待者限定)](http://cfjsummit2015pre.peatix.com/)
 
+#### 関連イベント
+- [議場で市長になりきりハッカソン (2015/10/31-11/1)](http://peatix.com/event/123224)
+
 #### 海外からのゲスト
 - Ben Balter
   - GitHub Government Liaison
@@ -96,9 +99,6 @@ Code for Japan Summit 2015の記者会見を 2015-09-25(金)13:00から開催し
 - 準備会Vol.10 (10/31)
 - 準備会Vol.11 (11/1)
 - 準備会Vol.12 (11/5)（設営）
-
-#### その他のイベント
-- [議場で市長になりきりハッカソン (2015/10/31-11/1)](http://peatix.com/event/123224)
 
 ### 過去のイベントと議事録
 - 準備会Vol.8 (10/17) 兼 Code for Tokyoハックデイ
