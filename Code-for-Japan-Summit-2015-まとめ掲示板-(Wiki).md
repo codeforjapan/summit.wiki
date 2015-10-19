@@ -23,6 +23,7 @@
 * [Code for Japan Summit 2015 個人スポンサーの募集 (Peatix)](http://cfjsummit2015supporter.peatix.com/)
 * [Code for Japan Summit 2015 ホームページ](http://summit2015.code4japan.org/)
 * [Code for Japan Summit 2015 Facebookイベント][1]
+* [Code for japan Summit 2015 プレイベント (関係者・招待者限定)](http://cfjsummit2015pre.peatix.com/)
 
 #### 登録フォーム
 
