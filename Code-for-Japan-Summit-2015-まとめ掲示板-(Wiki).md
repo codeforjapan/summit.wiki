@@ -25,6 +25,14 @@
 * [Code for Japan Summit 2015 Facebookイベント][1]
 * [Code for japan Summit 2015 プレイベント (関係者・招待者限定)](http://cfjsummit2015pre.peatix.com/)
 
+#### 海外からのゲスト
+- Ben Balter
+  - GitHub Government Liaison
+  - <http://ben.balter.com/>
+- Molly McLeod
+  - Code for America デザイナー
+  - <https://www.codeforamerica.org/people/molly-mcleod/>
+
 #### 登録フォーム
 
 * [会場内ブース出展希望](https://docs.google.com/forms/d/1yfxEbQ1UidVbpnu09rjt23QplFC14D0f1yVbnTLEvkk/viewform)
@@ -90,7 +98,7 @@ Code for Japan Summit 2015の記者会見を 2015-09-25(金)13:00から開催し
 - 準備会Vol.12 (11/5)（設営）
 
 #### その他のイベント
-- 10/31-11/1：IBMハッカソン (予定)
+- [議場で市長になりきりハッカソン (2015/10/31-11/1)](http://peatix.com/event/123224)
 
 ### 過去のイベントと議事録
 - 準備会Vol.8 (10/17) 兼 Code for Tokyoハックデイ
