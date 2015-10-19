@@ -148,6 +148,7 @@ Code for Japan Summit 2015に関する話は、[**Slack**](https://slack.com/)�
 - [サミット事務局チームのチャネル (#summit-2015-jimu)](https://cfj.slack.com/messages/summit-2015-jimu/)
 - [パンフレット、ホームページ、プレスなど外部広報に関するチャンネル(#summit-2015-media)](https://cfj.slack.com/messages/summit-2015-media/)
 - [豊島区とのやり取りについてまとめるチャンネル(#summit-2015-toshima)](https://cfj.slack.com/messages/summit-2015-toshima/)
+- [会場の設営、装飾、運用、搬入、最後は撤収まで追っかけて行くチャネル(#summit-2015-kaijo)](https://cfj.slack.com/messages/summit-2015-kaijo/)
 - [サミットで来年はこれをやりたい！とか、反省点をまとめるチャンネル(#summit-future)](https://cfj.slack.com/messages/summit-future/)
 
 ### その他
