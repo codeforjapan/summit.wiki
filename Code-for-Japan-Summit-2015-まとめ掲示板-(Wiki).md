@@ -44,7 +44,7 @@
 
 * [会場内ブース出展希望](https://docs.google.com/forms/d/1yfxEbQ1UidVbpnu09rjt23QplFC14D0f1yVbnTLEvkk/viewform)
 * [ポスターセッション](https://docs.google.com/forms/d/1BiKi4FUjzMuvga26saPhHR7IbhGtyr8HwqZaBd6jfok/viewform)
-* [(ブリゲードショーケース：発表申込みフォーム（〆切10/23）](https://docs.google.com/forms/d/1J2PlVqX29k6awfFni8XlpKywRU_88GvPFY9gus8Gric/viewform)
+* [ブリゲードショーケース：発表申込みフォーム（〆切10/23）](https://docs.google.com/forms/d/1J2PlVqX29k6awfFni8XlpKywRU_88GvPFY9gus8Gric/viewform)
 
 **<span style="color:red">下記の登録フォームからの一般募集は締め切りました。</span>**
 
