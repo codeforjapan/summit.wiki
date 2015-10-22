@@ -64,6 +64,7 @@
 
 各種資料類
 ------------
+* [企画や登壇者の情報シート・画像等 (Googleドライブ)](https://drive.google.com/drive/u/0/folders/0B56dyvV7HuNOUURRZlJpSUlwRDg)
 
 * [サミットカウントダウンスケジュール1020 (Excelファイル)](https://github.com/codeforjapan/summit/blob/master/2015/%E3%82%B5%E3%83%9F%E3%83%83%E3%83%88%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB1020.xls)
 * [企画全体管理シート1020 (Excelファイル)](https://github.com/codeforjapan/summit/blob/master/2015/%E4%BC%81%E7%94%BB%E5%85%A8%E4%BD%93%E7%AE%A1%E7%90%86%E3%82%B7%E3%83%BC%E3%83%881020.xls)
