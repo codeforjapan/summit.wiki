@@ -27,10 +27,13 @@
 * Code for Japan ランチチケット(予定)
 * Code for Japan 親睦会(予定)
 * 子ども向けワークショップ (Little bits) (予定)
+* 子ども向けワークショップ (キラキラブローチ) (予定)
 * 子ども向けワークショップ (Coder DoJo) (予定)
+* ボランティア募集 (予定)
+* マッピングパーティ - 旧庁舎周辺をマッピングする (予定)
 
 #### 関連イベント
-- [議場で市長になりきりハッカソン (2015/10/31-11/1)](http://peatix.com/event/123224)
+- [議場で市長になりきりハッカソン (10/31-11/1)](http://peatix.com/event/123224)
 
 #### 海外からのゲスト
 - Ben Balter
@@ -62,20 +65,26 @@
 各種資料類
 ------------
 
+* [サミットカウントダウンスケジュール1020](https://github.com/codeforjapan/summit/blob/master/2015/%E3%82%B5%E3%83%9F%E3%83%83%E3%83%88%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB1020.xls)
+* [企画全体管理シート1020](https://github.com/codeforjapan/summit/blob/master/2015/%E4%BC%81%E7%94%BB%E5%85%A8%E4%BD%93%E7%AE%A1%E7%90%86%E3%82%B7%E3%83%BC%E3%83%881020.xls)
+* [当日使うもの1020](https://github.com/codeforjapan/summit/blob/master/2015/%E5%BD%93%E6%97%A5%E4%BD%BF%E3%81%86%E3%82%82%E3%81%AE1020.xls)
+
 ### サミットタイムテーブル
 - ~~[サミットタイムテーブル0914](https://docs.google.com/spreadsheets/d/1ai19CBL5SuRDV2QaecUroISdtOMzBgeH3foYG68qy_w/edit)~~
-- ~~[サミットタイムテーブル1007](https://docs.google.com/spreadsheets/d/1U_kdPncpcrlc1i9itL1SZfN_fCdID7jpojfDrDOn3So/edit)~~
-- [サミットタイムテーブル1010](https://files.slack.com/files-pri/T02FMV4EB-F0C89TXRB/____________________________________1010.pdf)
+- [サミットタイムテーブル1007](https://docs.google.com/spreadsheets/d/1U_kdPncpcrlc1i9itL1SZfN_fCdID7jpojfDrDOn3So/edit)
+- ~~[サミットタイムテーブル1010](https://files.slack.com/files-pri/T02FMV4EB-F0C89TXRB/____________________________________1010.pdf)~~
 
 ### サミット案内状
 * [サミット企画者登壇者への案内書 (登壇者・企画者向け)](https://docs.google.com/document/d/13YXUFqcGrTzaoudrZCaMpBxrWAZXJIXZGSdH3jrfljE)
 * [サミットブースポスター企画者様への案内書 (ブース・ポスター企画者向け)](https://docs.google.com/document/d/1Fx3LCQEMB-JoKn3KHXvtNeGjF-i2F8IX08M0RduyNVQ)
+* [Summit登壇者事務連絡](https://docs.google.com/document/d/1wbd_-GVsE37BejyLr7eny2S66V7LaJ17_vumw0Xrxl0/edit)
 
 ### サミット提出書類
 
 * [サミット企画情報シート](https://drive.google.com/file/d/0B8MBrPe8ha1EVk9nMEJFejZ2NGs/view)
 * [サミットブース設置情報シート](https://drive.google.com/file/d/0B8MBrPe8ha1EWTRoYkFXYURKcWM/view)
 * [サミット登壇者情報シート](https://drive.google.com/file/d/0B8MBrPe8ha1EU1NNbk4xb0F6c3M/view)
+* [サミット登壇者情報シート_update](https://docs.google.com/spreadsheets/d/1KBKfyCSLo6MwX01Y8AhSTlGt8QuZgy2fTMoCIBqe1UU/edit)
 
 ### スポンサー関連
 
