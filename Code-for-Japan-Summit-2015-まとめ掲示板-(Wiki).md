@@ -33,7 +33,9 @@
 * マッピングパーティ - 旧庁舎周辺をマッピングする (予定)
 
 #### 関連イベント
-- [議場で市長になりきりハッカソン (10/31-11/1)](http://peatix.com/event/123224)
+* IBM Bluemix ハッカソン (2015-10-31(土) 〜 2015-11-01(日))
+  - [議場で市長になりきりハッカソン](http://peatix.com/event/123224)
+  - [IBM Bluemix ハッカソン「災害復旧や街に役立つアプリを作ろう」](https://codeforjapan.doorkeeper.jp/events/33774)
 
 #### 海外からのゲスト
 - Ben Balter
