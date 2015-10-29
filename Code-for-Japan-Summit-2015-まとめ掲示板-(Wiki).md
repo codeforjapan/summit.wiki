@@ -24,8 +24,7 @@
 * [Code for Japan Summit 2015 ホームページ](http://summit2015.code4japan.org/)
 * [Code for Japan Summit 2015 Facebookイベント][1]
 * [Code for japan Summit 2015 プレイベント (関係者・招待者限定)](http://cfjsummit2015pre.peatix.com/)
-* Code for Japan ランチチケット(予定)
-* Code for Japan 親睦会(予定)
+* [Code for Japan ランチ& 親睦会 チケット](http://cfjsummit2015party.peatix.com/)
 * 子ども向けワークショップ (Little bits) (予定)
 * 子ども向けワークショップ (キラキラブローチ) (予定)
 * 子ども向けワークショップ (Coder DoJo) (予定)
