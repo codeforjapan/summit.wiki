@@ -120,8 +120,6 @@ Code for Japan Summit 2015の記者会見を 2015-09-25(金)13:00から開催し
 - [イベントアイデア](https://goo.gl/cQghQc)
 
 ### これからのイベントと予定
-- 準備会Vol.9 (10/24)
-    - [facebookイベント](https://www.facebook.com/events/1614274122126584/)
 - 準備会Vol.10 (10/31)
     - [facebookイベント](https://www.facebook.com/events/503640416481076/)
 - 準備会Vol.11 (11/1)
@@ -130,6 +128,8 @@ Code for Japan Summit 2015の記者会見を 2015-09-25(金)13:00から開催し
     - facebookイベント
 
 ### 過去のイベントと議事録
+- 準備会Vol.9 (10/24)
+    - [facebookイベント](https://www.facebook.com/events/1614274122126584/)
 - 準備会Vol.8 (10/17) 兼 Code for Tokyoハックデイ
    - 準備会Vol.8は中止となりました。
    - [Code for Tokyo - Civic Hack Night (10/17)](https://www.facebook.com/events/163094544036570/)として会場内で掃除をしました。
