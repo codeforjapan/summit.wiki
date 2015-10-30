@@ -22,14 +22,19 @@
 * [Code for Japan Summit 2015 申し込みページ (Peatix)](http://cfjsummit2015.peatix.com/)
 * [Code for Japan Summit 2015 個人スポンサーの募集 (Peatix)](http://cfjsummit2015supporter.peatix.com/)
 * [Code for Japan Summit 2015 ホームページ](http://summit2015.code4japan.org/)
-* [Code for Japan Summit 2015 Facebookイベント][1]
+   - [タイムテーブル](http://summit2015.code4japan.org/timetable/)
+* [Code for Japan Summit 2015 Facebookイベント](https://www.facebook.com/events/1177466602268795/)
+* ~~[(旧)Code for Japan Summit 2015 Facebookイベント (OBSOLETE)](https://www.facebook.com/events/131517790520820/)~~
 * [Code for japan Summit 2015 プレイベント (関係者・招待者限定)](http://cfjsummit2015pre.peatix.com/)
 * [Code for Japan ランチ& 親睦会 チケット](http://cfjsummit2015party.peatix.com/)
+ - [お祭り・イベントなどで食品を取扱う際の届出について](http://www.city.toshima.lg.jp/215/kurashi/ese/shokuhin/021273.html)
+* [当日ボランティア募集のフォーム](http://goo.gl/forms/RInyk5nHlH)
 * 子ども向けワークショップ (Little bits) (予定)
 * 子ども向けワークショップ (キラキラブローチ) (予定)
 * 子ども向けワークショップ (Coder DoJo) (予定)
-* ボランティア募集 (予定)
 * マッピングパーティ - 旧庁舎周辺をマッピングする (予定)
+
+[1]: https://www.facebook.com/events/131517790520820/
 
 #### 関連イベント
 * IBM Bluemix ハッカソン (2015-10-31(土) 〜 2015-11-01(日))
@@ -56,7 +61,6 @@
 * ~~[ワークショップ開催（一般参加型）](https://docs.google.com/forms/d/1zRFVS_B2khVViqvAGIjKJA1s_NhscxZKpE5cqnJI7jo/viewform)~~
 * ~~[ワークショップ開催（講師養成型）](https://docs.google.com/forms/d/1y3xQPjRCbeZ8Oion1s6YcEyET8IcH95Qd1_4_iktwuE/viewform)~~
 
-[1]: https://www.facebook.com/events/131517790520820/
 
 タスク関係
 ------------
@@ -70,6 +74,11 @@
 * [サミットカウントダウンスケジュール1020 (Excelファイル)](https://github.com/codeforjapan/summit/blob/master/2015/%E3%82%B5%E3%83%9F%E3%83%83%E3%83%88%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB1020.xls)
 * [企画全体管理シート1020 (Excelファイル)](https://github.com/codeforjapan/summit/blob/master/2015/%E4%BC%81%E7%94%BB%E5%85%A8%E4%BD%93%E7%AE%A1%E7%90%86%E3%82%B7%E3%83%BC%E3%83%881020.xls)
 * [当日使うもの1020 (Excelファイル)](https://github.com/codeforjapan/summit/blob/master/2015/%E5%BD%93%E6%97%A5%E4%BD%BF%E3%81%86%E3%82%82%E3%81%AE1020.xls)
+
+### 自治体向け依頼文案
+* [手順書](https://docs.google.com/document/d/1M8QOKmjdSaamD1BmXR_RjrBtrRSo_EdmDjM-bzJ5BT4/edit?usp=sharing)
+* [本人宛依頼](https://docs.google.com/document/d/13peWlJFj-e1Dzh58TDODjTUGR94m7zkZNxeergkoL5g/edit?usp=sharing)
+* [上長宛派遣依頼](https://docs.google.com/document/d/1n6fgS3iUHGT8MtJ17SvGwqrFynve7WlRfh8J0oNti4E/edit?usp=sharing)
 
 ### サミットタイムテーブル
 - ~~[サミットタイムテーブル0914](https://docs.google.com/spreadsheets/d/1ai19CBL5SuRDV2QaecUroISdtOMzBgeH3foYG68qy_w/edit)~~
