@@ -29,9 +29,16 @@
 * [Code for Japan ランチ& 親睦会 チケット](http://cfjsummit2015party.peatix.com/)
  - [お祭り・イベントなどで食品を取扱う際の届出について](http://www.city.toshima.lg.jp/215/kurashi/ese/shokuhin/021273.html)
 * [当日ボランティア募集のフォーム](http://goo.gl/forms/RInyk5nHlH)
-* 子ども向けワークショップ (Little bits) (予定)
-* 子ども向けワークショップ (キラキラブローチ) (予定)
-* 子ども向けワークショップ (Coder DoJo) (予定)
+* 子ども向けワークショップ (Little bits) 
+  - [[CfJS2015] littleBitsでみんなの街を作ろう！デモ展示＆ワークショップ](https://tmcn.doorkeeper.jp/events/34050)
+* 子ども向けワークショップ (キラキラブローチ) 
+  - [[CfJS2015] 親子で作るアクセサリーワークショップ「ゆれると光るレジンブローチ-光の特性-」](https://tmcn.doorkeeper.jp/events/33771)
+* 子ども向けワークショップ (Coder DoJo) 
+  - [[CfJS2015] Civic Tech Dojo for Kids 〜 こども（もおとなも）プログラミング体験 (1)](https://tmcn.doorkeeper.jp/events/33826)
+  - [[CfJS2015] Civic Tech Dojo for Kids 〜 こども（もおとなも）プログラミング体験 (2)]
+(https://tmcn.doorkeeper.jp/events/33914)
+* [[CfJS2015] プログラミング脳を育む「PETS」体験ワークショップ(1)](https://tmcn.doorkeeper.jp/events/33773)
+
 * マッピングパーティ - 旧庁舎周辺をマッピングする (予定)
 
 [1]: https://www.facebook.com/events/131517790520820/
