@@ -39,7 +39,7 @@
 (https://tmcn.doorkeeper.jp/events/33914)
 * [[CfJS2015] プログラミング脳を育む「PETS」体験ワークショップ(1)](https://tmcn.doorkeeper.jp/events/33773)
 
-* マッピングパーティ - 旧庁舎周辺をマッピングする (予定)
+* [11/7土曜】Code for SAITAMA 池袋マッピングパーティー【Code for Toshima共催】](https://www.facebook.com/events/488767151305916/)
 
 [1]: https://www.facebook.com/events/131517790520820/
 
