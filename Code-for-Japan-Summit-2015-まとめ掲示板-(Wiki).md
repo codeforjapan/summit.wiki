@@ -38,6 +38,7 @@
   - [[CfJS2015] Civic Tech Dojo for Kids 〜 こども（もおとなも）プログラミング体験 (2)]
 (https://tmcn.doorkeeper.jp/events/33914)
 * [【11/7土曜】Code for SAITAMA 池袋マッピングパーティー【Code for Toshima共催】](https://www.facebook.com/events/488767151305916/)
+* [[CfJS2015] 君も空を飛べる！怪獣がビルを壊す！GIFアニメを作ってみよう！](https://tmcn.doorkeeper.jp/events/34158)
 
 [1]: https://www.facebook.com/events/131517790520820/
 
