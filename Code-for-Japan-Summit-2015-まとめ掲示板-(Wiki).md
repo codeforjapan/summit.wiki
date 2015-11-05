@@ -40,6 +40,7 @@
 * [【11/7土曜】Code for SAITAMA 池袋マッピングパーティー【Code for Toshima共催】](https://www.facebook.com/events/488767151305916/)
 * [[CfJS2015] 君も空を飛べる！怪獣がビルを壊す！GIFアニメを作ってみよう！](https://tmcn.doorkeeper.jp/events/34158)
 * 11/6〜8の随時 「ご当地萌えキャラ作成ワークショップ」
+* [Code for Japam Summit オールナイト企画](https://www.facebook.com/events/922856364470534/)
 
 [1]: https://www.facebook.com/events/131517790520820/
 
