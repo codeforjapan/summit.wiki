@@ -35,7 +35,8 @@
 * [2日目](https://www.flickr.com/photos/fumihirokato/sets/72157660941385766)
 * [3日目](https://www.flickr.com/photos/fumihirokato/sets/72157660981618062)
 
-<a href="http://creativecommons.org/licenses/by-nd/4.0/deed.ja" class="nonexternal"><img src="http://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc.eu.png" alt="CC BY NC" border="0" width=100px /></a> Copyright (c) 2015 [Fumihiro Kato](https://www.facebook.com/fumihiro)
+<a href="http://creativecommons.org/licenses/by-nd/4.0/deed.ja" class="nonexternal"><img src="http://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc.eu.png" alt="CC BY NC" border="0" width=100px /></a> Copyright (c) 2015 [Fumihiro Kato](https://www.facebook.com/fumihiro) <br>
+
 この作品は[クリエイティブ・コモンズ・ライセンス 表示-改変禁止 4.0 国際 (CC BY-ND 4.0)](http://creativecommons.org/licenses/by-nd/4.0/deed.ja)の下でライセンスされています。
 
 関連ページ
