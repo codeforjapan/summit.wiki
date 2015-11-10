@@ -18,11 +18,32 @@
      - デイコンセプト：シビックテックと動き出す・Code for ローカル
   - 2015/11/08（日）
      - デイコンセプト：みんなと動き出す・Code for ソーシャル
-
-### イベントの動画
+* ハッシュタグ
+  - #cfjsummit15 (Code for Japan Summit 2015 公式)
+  - #cfjsummit (Code for Japan Summit公式)
+### サミットの動画
 イベントの動画をYouTubeにアップしています
-
 * [YouTube](https://www.youtube.com/user/codeforJP)
+
+### サミット写真
+* [Flickr(#cfjsummit15)](https://www.flickr.com/search/?text=%23cfjsummit15)
+
+#### [Fumihiro Kato](https://www.facebook.com/fumihiro) さん撮影
+
+[Fumihiro Kato](https://www.facebook.com/fumihiro)が、サミットの3日間の写真をアップしてくれています。
+ライセンスは、CC-BY-NC で公開してくれていますので、商用目的以外であれば自由にお使いください。
+
+* [1日目](https://www.flickr.com/photos/fumihirokato/sets/72157660229755028)
+* [2日目](https://www.flickr.com/photos/fumihirokato/sets/72157660941385766)
+* [3日目](https://www.flickr.com/photos/fumihirokato/sets/72157660981618062)
+
+Copyright (c) 2015 [Fumihiro Kato](https://www.facebook.com/fumihiro)
+<a href="http://creativecommons.org/licenses/by-nd/4.0/deed.ja" class="nonexternal"><img src="http://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc.eu.png" alt="CC BY NC" border="0"/></a>
+
+![CC-BY-NC](http://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc.eu.png)
+この作品は[クリエイティブ・コモンズ・ライセンス 表示-改変禁止 4.0 国際 (CC BY-ND 4.0)](http://creativecommons.org/licenses/by-nd/4.0/deed.ja
+)の下でライセンスされています。
+
 
 関連ページ
 ----------
