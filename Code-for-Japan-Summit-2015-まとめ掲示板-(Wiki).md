@@ -28,14 +28,14 @@
 ### サミット写真
 * [Flickr(#cfjsummit15)](https://www.flickr.com/search/?text=%23cfjsummit15)
 
-#### Fumihiro Kato さん撮影
-[Fumihiro Kato](https://www.facebook.com/fumihiro)が、サミットの3日間の写真をアップしてくれています。
+#### Fumihiko Kato さん撮影
+[Fumihiko Kato](https://www.facebook.com/fumihiro)が、サミットの3日間の写真をアップしてくれています。
 ライセンスは、CC-BY-NC で公開してくれていますので、商用目的以外であれば自由にお使いください。
 * [1日目](https://www.flickr.com/photos/fumihirokato/sets/72157660229755028)
 * [2日目](https://www.flickr.com/photos/fumihirokato/sets/72157660941385766)
 * [3日目](https://www.flickr.com/photos/fumihirokato/sets/72157660981618062)
 
-<a href="http://creativecommons.org/licenses/by-nc/4.0/deed.ja" class="nonexternal"><img src="http://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc.eu.png" alt="CC BY NC" border="0" width=100px /></a> Copyright (c) 2015 [Fumihiro Kato](https://www.facebook.com/fumihiro)<br>
+<a href="http://creativecommons.org/licenses/by-nc/4.0/deed.ja" class="nonexternal"><img src="http://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc.eu.png" alt="CC BY NC" border="0" width=100px /></a> Copyright (c) 2015 [Fumihiko Kato](https://www.facebook.com/fumihiro)<br>
 この作品は[クリエイティブ・コモンズ・ライセンス (CC BY-NC 4.0)](http://creativecommons.org/licenses/by-nc/4.0/deed.ja)の下でライセンスされています。
 
 関連ページ
