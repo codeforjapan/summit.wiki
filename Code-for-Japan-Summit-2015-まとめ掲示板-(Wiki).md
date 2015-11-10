@@ -21,6 +21,7 @@
 * ハッシュタグ
   - #cfjsummit15 (Code for Japan Summit 2015 公式)
   - #cfjsummit (Code for Japan Summit公式)
+
 ### サミットの動画
 イベントの動画をYouTubeにアップしています
 * [YouTube](https://www.youtube.com/user/codeforJP)
